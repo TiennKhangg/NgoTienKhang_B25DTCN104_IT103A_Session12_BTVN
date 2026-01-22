@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN5</title>
+    <style>
+        :root {
+            --primary-color: #6c63ff;
+            --bg-color: #f8f9fa;
+            --text-main: #333;
+            --text-sub: #666;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .faq-container {
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .badge {
+            background-color: #e8e7ff;
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin: 20px 0;
+            color: var(--text-main);
+        }
+
+        .description {
+            color: var(--text-sub);
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        .faq-list {
+            text-align: left;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #eee;
+        }
+
+        .faq-input {
+            display: none;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: bold;
+            color: var(--text-main);
+            transition: 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background-color: white;
+            padding: 0 25px;
+            color: var(--text-sub);
+            line-height: 1.6;
+        }
+
+        .faq-input:checked + .faq-question {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .faq-input:checked ~ .faq-answer {
+            max-height: 200px;
+            padding: 20px 25px;
+        }
+
+        .faq-question i {
+            transition: 0.3s;
+        }
+        .faq-input:checked + .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .description { font-size: 16px; }
+            .faq-question { font-size: 15px; padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="faq-container">
+        <span class="badge">Câu hỏi thường gặp</span>
+        <h1>Bạn có thắc mắc?</h1>
+        <p class="description">Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q1" class="faq-input" checked>
+                <label for="q1" class="faq-question">
+                    Tôi có thể học trên điện thoại không?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi nơi.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q2" class="faq-input">
+                <label for="q2" class="faq-question">
+                    Chứng chỉ có được công nhận không?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Chứng chỉ tại EduLearn được cấp bởi các đối tác uy tín và có giá trị chuyên môn cao trong hồ sơ xin việc của bạn.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q3" class="faq-input">
+                <label for="q3" class="faq-question">
+                    Tôi có thể hoàn tiền nếu không hài lòng?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Chúng tôi có chính sách hoàn tiền trong vòng 7 ngày đầu tiên nếu bạn không hài lòng với nội dung khóa học.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q4" class="faq-input">
+                <label for="q4" class="faq-question">
+                    Làm thế nào để liên hệ với giảng viên?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Bạn có thể gửi câu hỏi trực tiếp trong phần thảo luận dưới mỗi bài học hoặc tham gia nhóm hỗ trợ riêng.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q5" class="faq-input">
+                <label for="q5" class="faq-question">
+                    Tôi có thể tải video về để xem offline không?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Hiện tại hệ thống hỗ trợ tải tài liệu học tập. Tính năng xem offline trên ứng dụng di động đang được cập nhật.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

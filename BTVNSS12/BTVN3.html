@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN3</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            margin: 0;
+            background: #f6f7fb;
+            padding: 40px 16px;
+        }
+
+        .pricing{
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .badge{
+            display: inline-block;
+            background: #eef0ff;
+            color: #6c63ff;
+            font-size: 12px;
+            padding: 6px 12px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        .pricing h2{
+            font-size: 32px;
+            margin: 8px 0;
+        }
+
+        .subtitle{
+            color: #777;
+            margin-bottom: 40px;
+        }
+
+        .pricing-list{
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card{
+            background: #fff;
+            width: 320px;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: left;
+            position: relative;
+        }
+
+        .card h3{
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .price{
+            font-size: 28px;
+            font-weight: bold;
+            color: #6c63ff;
+            margin-bottom: 20px;
+        }
+
+        .price span{
+            font-size: 14px;
+            color: #777;
+            font-weight: normal;
+        }
+
+        .features{
+            list-style: none;
+            padding: 0;
+            margin: 0 0 24px;
+        }
+
+        .features li{
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .features li::before{
+            content: "✔";
+            color: #22c55e;
+            margin-right: 8px;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #6c63ff;
+            background: #fff;
+            color: #6c63ff;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .card.pro{
+            border: 2px solid #6c63ff;
+        }
+
+        .card.pro .btn{
+            background: #2979ff;
+            color: #fff;
+            border: none;
+        }
+
+        @media (max-width: 768px){
+            .pricing h2{
+                font-size: 26px;
+            }
+
+            .card{
+                width: 100%;
+                max-width: 360px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="pricing">
+    <span class="badge">Bảng giá</span>
+    <h2>Chọn gói phù hợp với bạn</h2>
+    <p class="subtitle">Linh hoạt và phù hợp với mọi nhu cầu học tập</p>
+
+    <div class="pricing-list">
+
+        <div class="card">
+            <h3>Cơ bản</h3>
+            <div class="price">499.000đ <span>/tháng</span></div>
+
+            <ul class="features">
+                <li>Truy cập 50+ khóa học</li>
+                <li>Học trên mọi thiết bị</li>
+                <li>Hỗ trợ cộng đồng</li>
+                <li>Chứng chỉ</li>
+                <li>Hỗ trợ 1-1</li>
+            </ul>
+
+            <button class="btn">Chọn gói</button>
+        </div>
+
+        <div class="card pro">
+            <h3>Chuyên nghiệp</h3>
+            <div class="price">999.000đ <span>/tháng</span></div>
+
+            <ul class="features">
+                <li>Truy cập tất cả khóa học</li>
+                <li>Học trên mọi thiết bị</li>
+                <li>Hỗ trợ cộng đồng</li>
+                <li>Chứng chỉ sau mỗi khóa học</li>
+                <li>Hỗ trợ 1-1 với mentor</li>
+            </ul>
+
+            <button class="btn">Chọn gói</button>
+        </div>
+
+        <div class="card">
+            <h3>Doanh nghiệp</h3>
+            <div class="price">Liên hệ</div>
+
+            <ul class="features">
+                <li>Tất cả tính năng Pro</li>
+                <li>Quản lý nhóm học viên</li>
+                <li>Báo cáo tiến độ chi tiết</li>
+                <li>Khóa học tùy chỉnh</li>
+                <li>Hỗ trợ chuyên dụng</li>
+            </ul>
+
+            <button class="btn">Liên hệ</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

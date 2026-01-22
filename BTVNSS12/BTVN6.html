@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN6</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-section {
+            background-color: #f8f9fa;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .badge {
+            background-color: #e8e7ff;
+            color: #6c63ff;
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .faq-section h1 {
+            font-size: 42px;
+            margin: 20px 0;
+            color: #222;
+        }
+
+        .description {
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 1px;
+            border: 1px solid #eee;
+        }
+
+        .faq-input { display: none; }
+
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: 0.3s ease;
+            padding: 0 20px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .faq-input:checked + .faq-question {
+            background-color: #6c63ff;
+            color: white;
+        }
+
+        .faq-input:checked ~ .faq-answer {
+            max-height: 200px;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #11142d;
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 20px;
+            gap: 30px;
+        }
+
+        .footer-col {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-col.brand { flex: 2; }
+
+        .footer-logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #6c63ff;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-col p {
+            color: #adb5bd;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-icons a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-col h4 {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+            color: #adb5bd;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #888;
+        }
+
+        @media (max-width: 768px) {
+            .footer-main {
+                flex-direction: column;
+            }
+            .footer-col.brand {
+                order: -1; /* Đưa logo lên đầu khi ở mobile */
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+            h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="faq-section">
+        <span class="badge">Câu hỏi thường gặp</span>
+        <h1>Bạn có thắc mắc?</h1>
+        <p class="description">Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q1" class="faq-input" checked>
+                <label for="q1" class="faq-question">
+                    Tôi có thể học trên điện thoại không?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">
+                    Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi nơi.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="radio" name="faq" id="q2" class="faq-input">
+                <label for="q2" class="faq-question">
+                    Chứng chỉ có được công nhận không?
+                    <i class="fas fa-chevron-down"></i>
+                </label>
+                <div class="faq-answer">Chứng chỉ có giá trị trên toàn hệ thống EduLearn.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-col brand">
+                <div class="footer-logo"><i class="fas fa-book"></i> EduLearn</div>
+                <p>Nền tảng học trực tuyến hàng đầu, mang đến trải nghiệm học tập tốt nhất cho mọi người.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Khóa học</h4>
+                <ul>
+                    <li>Lập trình</li>
+                    <li>Thiết kế</li>
+                    <li>Marketing</li>
+                    <li>Kinh doanh</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Về chúng tôi</h4>
+                <ul>
+                    <li>Giới thiệu</li>
+                    <li>Đội ngũ</li>
+                    <li>Sự nghiệp</li>
+                    <li>Liên hệ</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="far fa-envelope"></i> info@edulearn.vn</li>
+                    <li><i class="fas fa-phone-alt"></i> 1900 1234</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Hà Nội, Việt Nam</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>© 2025 EduLearn. Tất cả quyền được bảo lưu.</div>
+            <div>Được thiết kế với <span style="color: #ff4d4d;">❤</span> bởi EduLearn Team</div>
+        </div>
+    </footer>
+
+</body>
+</html>
